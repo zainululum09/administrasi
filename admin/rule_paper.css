@@ -1,0 +1,47 @@
+body{
+    width: 280px;
+    font-family: "Arial";
+    font-size: 14px;
+}
+.id_sekolah{
+    font-size: 12px;
+}
+.dash{
+  border: 0 none;
+  border-top: 1.5px dashed #322f32;
+  background: none;
+  height:0;
+} 
+.ttd{
+    width: 120px;
+    float: left;
+}
+.tgl{
+    margin-top: 15px;
+    clear: both;
+    float: right;
+    text-align: right;
+    padding: 5px 10px 5px 0px;
+    width: 300px;
+    font-size: 12px;
+}
+.kelas_siswa{
+    float: right;
+}
+
+.table-id{
+    font-size: 12px;
+}
+.table-data th{
+    font-size: 12px;
+}
+.table-data td{
+    font-size: 12px;
+    border-collapse: collapse;
+    margin-bottom: 5px;
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+}
+.table-id label{
+    float: right;
+}

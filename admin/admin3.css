@@ -1,0 +1,229 @@
+html, body {
+	background-color: #ffffff;
+	width: 100%;
+	height: auto;
+	margin-left: 0px;
+	padding: 0px;
+	background-repeat: no-repeat;
+	background-position: left;
+	font-family: "Consolas";
+	margin-top: 10px;
+}
+.id_peserta_didik{
+    font-family: "Consolas";
+    margin-top: 10px;
+}
+.id_peserta_didik table{
+    margin-top: 10px;
+}
+.kop{
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+.kop_left {
+    float: left;
+}
+.kop_right{
+    text-align: right;
+    float: right;
+}
+.head_kwitansi{
+    font-size: 20px;
+    font-weight: bold;
+}
+table {
+}
+
+.table-common {
+	clear: both;
+	text-align: left;
+	font-size: 16px;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #ffff;
+	border-collapse: collapse;
+	border-top: #ffff solid 1px;
+	border-left: #ffff solid 1px;
+	margin: 10px 0px;
+	font-family: "Consolas";
+}
+
+.table-common th {
+	color: #000;
+	font-size: 0.8em;
+	text-transform: uppercase;
+	text-align: center;
+	padding: 0.5em;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #0000;
+	border-collapse: collapse;
+	background-color: #E6E6E6;
+}
+
+.table-common td {
+	padding: 0.5em;
+	color: #333333;
+	vertical-align: top;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #0000;
+	border-collapse: collapse;
+	background-color:#fafafa;
+}
+
+.table-common a {
+	color: #464646;
+	text-decoration: none;
+}
+
+.table-common .nama {
+	width: 150px;
+	font-weight: bold;
+}
+
+.table-common .judul {
+	width: 200px;
+}
+
+.table-common-alert td {
+	background-color: #ebebeb;
+	color: #363636;
+}
+
+.table-common-alert a {
+	color: #3C7901;
+}
+
+.table-common-alert a:hover {
+	color: #BACF9B;
+}
+
+.table-common-links {
+}
+
+.table-common-links a {
+	border: #C7E1CB 1px solid;
+	padding: 4px 7px;
+	margin: 0px 0px 0px 5px;
+	display: block;
+	float: left;
+	font-size: 8pt;
+	background:#eaeaea
+}
+
+.table-common-links a:hover {
+	text-decoration: none;
+	/*background-image: url('../images/table-common-header.gif');
+	background-repeat: repeat-x;*/
+	background-color:#E4EADB;
+	color:#316D3A;
+	padding: 3px 6px;
+	border: #EFF8E2 2px solid;
+	border-top: #EFF8E2 2px solid;
+	border-left: #EFF8E2 2px solid;
+
+}
+
+.table-common-links a:active {
+	text-decoration: none;
+	padding: 4px 5px 2px 7px;
+	border: #E6E6E6 2px solid;
+	border-bottom: #E6E6E6 2px solid;
+	border-right: #E6E6E6 2px solid;
+
+}
+
+.table-common-links images
+{
+	border: none;
+}
+
+.table-form {
+	clear: both;
+	background-color: #FFF;
+	/*background-image: url('../images/table-form-bg.gif');
+	background-repeat: repeat-y;*/
+	background-position: left;
+
+	padding: 0px 0px 0px 0px;
+	border: 1px solid #E6E6E6;
+	border-collapse: collapse;
+	border-top: #E6E6E6 solid 1px;
+	border-left: #E6E6E6 solid 1px;
+	text-align: left;
+	font-size: 1.0em;
+	margin: 20px 20px;
+	width: 80%;
+}
+
+.table-form ul {
+	padding: 0px;
+	margin: 0px 0px 0px 20px;
+	list-style-type: square;
+}
+
+.table-form tr {
+}
+
+.table-form-name {
+	color: #003366;
+	width: 90px;
+	text-align: right;
+	font-weight: normal;
+	vertical-align: top;
+	padding: 8px 10px 6px 10px;
+	border-bottom: #E6E6E6 1px solid;
+}
+
+.table-form th {
+	color:#464646;
+	text-align: left;
+	font-weight: normal;
+	vertical-align: top;
+	padding: 10px 10px 8px 15px;
+	border-bottom: #E6E6E6 1px solid;
+}
+
+.table-form-input {
+	color: #000000;
+	padding: 4px 15px 6px 0px;
+	border-bottom: #ddd 1px solid;
+}
+
+.table-form td {
+	color: #000000;
+	padding: 4px 15px 6px 5px;
+	border-bottom: #E6E6E6 1px solid;
+	/*border-left: #ddd 1px solid;*/
+}
+
+.table-form-noline {
+	color: #000000;
+	padding: 4px 15px 6px 5px;
+	border-bottom: #fff 1px solid !important;
+	/*border-left: #ddd 1px solid;*/
+}
+
+.table-form cite {
+	color: #666666;
+	font-style: normal;
+}
+
+
+.button{
+	border:1px #999 solid;
+	font-weight: bold;
+	color: #053f56;
+	background-color: #f4f8f5;
+	background-image: url('../image/login-button.gif');
+	background-repeat: repeat-x;
+
+}
+
+.button:hover {
+	border:1px #ccc solid;
+	color: #186d40;
+	background-color: #ffffff;
+	cursor:pointer
+}
